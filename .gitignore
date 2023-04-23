@@ -9,5 +9,8 @@ ar.json
 !.yarn/sdks
 !.yarn/versions
 .eslintcache
-.vscode/**
 .DS_Store
+temp_auto_push.bat
+temp_interactive_push.bat
+branch_structure.json
+config.bat
